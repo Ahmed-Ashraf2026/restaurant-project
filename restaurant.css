@@ -105,7 +105,7 @@ header .content .bth:hover{
     margin: auto;
 }
 #about{
-    height: 80vh;
+    padding: 5rem 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -152,7 +152,7 @@ header .content .bth:hover{
 /* About End */
 /* Offer Start */
 #offer{
-    height: 90vh;
+    padding: 5rem 0;
     display: flex;
     justify-content: center;
     background: url(./img/offer-background.jpg)center center /cover fixed;
